@@ -408,3 +408,16 @@ ul.interests li::before {
         gap: 0.25rem;
     }
 }
+
+/* ─── BUSINESS ────────────────────────────────── */
+
+#business .col p:not(.lead):not(.business-links) {
+    font-size: 0.95rem;
+    color: var(--secondary);
+    line-height: 1.78;
+}
+#business .col p + p { margin-top: 1.1rem; }
+#business .lead a { color: inherit; font-weight: 600; }
+#business .lead a:hover { color: var(--accent); text-decoration: none; }
+.business-links .blog-cta { margin-top: 0.5rem; }
+.business-links .dot { margin: 0 0.6rem; color: var(--secondary); }

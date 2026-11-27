@@ -21,6 +21,7 @@
             <li><a href="#research">Research</a></li>
             <li><a href="#work">Work</a></li>
             <li><a href="#projects">Projects</a></li>
+            <li><a href="#business">Business</a></li>
             <li><a href="#education">Education</a></li>
             <li><a href="#cv">CV</a></li>
             <li><a href="#contact">Contact</a></li>
@@ -139,7 +140,7 @@
                     <div class="entry">
                         <p class="entry-title">ADAPT Framework Replication</p>
                         <p class="entry-status">2026 · Technical review submitted for publication</p>
-                        <p>Physical-hardware replication of ADAPT, an adaptive camouflage-based deception framework for trapping APTs (Putrevu et al., ACM 2024). A 6-VM network across two privilege tiers with HTTP/FTP servers and an OpenVPN backbone, covering all three APT attack paths (APT-40, APT-28, Lazarus/APT-38) with MITRE TTP-aligned honey credentials and induced vulnerabilities. I built Chatterbox, a covert app that exfiltrates logs from all 6 VMs to a Kafka broker over an encrypted channel, and wired the Kafka → Elasticsearch → dashboard pipeline for near real-time attack path correlation.</p>
+                        <p>Physical-hardware replication of ADAPT, an adaptive camouflage-based deception framework for trapping APTs (<a href="https://dl.acm.org/doi/full/10.1145/3651991" target="_blank" rel="noopener noreferrer">Putrevu et al., ACM 2024</a>). A 6-VM network across two privilege tiers with HTTP/FTP servers and an OpenVPN backbone, covering all three APT attack paths (APT-40, APT-28, Lazarus/APT-38) with MITRE TTP-aligned honey credentials and induced vulnerabilities. I built Chatterbox, a covert app that exfiltrates logs from all 6 VMs to a Kafka broker over an encrypted channel, and wired the Kafka → Elasticsearch → dashboard pipeline for near real-time attack path correlation.</p>
                         <p>Evaluating it afterwards showed that the framework's core CVEs (CVE-2021-41773, CVE-2022-0847) are fully patched and no longer representative of real APT tradecraft. I documented this in an independent technical review, now submitted for publication.</p>
                     </div>
 
@@ -152,9 +153,26 @@
                     <div class="entry">
                         <p class="entry-title">Honeypot Log Analyser</p>
                         <p class="entry-status">2025</p>
-                        <p>Python toolkit for HTTP honeypot log analysis. A priority-ordered regex classification engine sorts attack events (command injection, path traversal, CMS scanning) into severity tiers across 10,000+ log entries per weekly cycle. MaxMind GeoLite2 geolocation and credential extraction from HTTP POST payloads cut manual threat analysis time by ~50%. <a href="https://github.com/thisisdhruvchopra" target="_blank" rel="noopener noreferrer">GitHub</a></p>
+                        <p>Python toolkit for HTTP honeypot log analysis. A priority-ordered regex classification engine sorts attack events (command injection, path traversal, CMS scanning) into severity tiers across 10,000+ log entries per weekly cycle. MaxMind GeoLite2 geolocation and credential extraction from HTTP POST payloads cut manual threat analysis time by ~50%. <a href="https://github.com/thisisdhruvchopra/log-analyser" target="_blank" rel="noopener noreferrer">GitHub</a></p>
                     </div>
 
+                </div>
+            </div>
+        </section>
+
+        <!-- ── BUSINESS ── -->
+        <section id="business">
+            <div class="row">
+                <h2>Business</h2>
+                <div class="col">
+                    <p class="lead">Outside of security, I run <a href="https://www.nightfury.co.in/" target="_blank" rel="noopener noreferrer">Nightfury</a>, a trademarked automotive lifestyle brand I founded in Kanpur in February 2026. It started as a hobby. At some point the hobby asked to become a business, and I said yes.</p>
+                    <p>It is my entrepreneurial journey, built alongside my full-time role at C3iHub. I took it from an idea to a registered brand on my own: negotiated with 3 manufacturers, built the supply chain end to end, and grew B2B distribution to 25+ dealers. The range covers 4W and 2W LED headlights and car fragrances, with 18 products listed online. I also run the marketing, the website, and e-commerce.</p>
+                    <p>Tech is still my passion. Nightfury is a different kind of engineering, with supply chains and dealer networks instead of honeypots, but the instinct is the same: build something real and see it hold up in the real world.</p>
+                    <p class="business-links">
+                        <a href="https://www.nightfury.co.in/" class="blog-cta" target="_blank" rel="noopener noreferrer">Visit nightfury.co.in →</a>
+                        <span class="dot">&middot;</span>
+                        <a href="https://www.flipkart.com/automotive-accessories/car-air-purifiers-and-air-fresheners/car-air-fresheners-refills/car-air-fresheners/nightfury~brand/pr?sid=1mt,bpx,bij,z6n" class="blog-cta" target="_blank" rel="noopener noreferrer">Shop on Flipkart →</a>
+                    </p>
                 </div>
             </div>
         </section>
